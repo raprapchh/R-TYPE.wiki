@@ -1,4 +1,4 @@
-# Welcome to the repo-r-type wiki!
+# Welcome to the repo-r-type wiki !
 
 # R-Type: Advanced C++ Game Engine
 
