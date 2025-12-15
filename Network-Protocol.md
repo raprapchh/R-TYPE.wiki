@@ -1,5 +1,3 @@
-# Network Protocol Specification
-
 This document defines the binary communication protocol used between the R-Type Client and Server. It is designed to be lightweight, low-latency, and suitable for real-time UDP communication.
 
 ## 1. Protocol Overview
