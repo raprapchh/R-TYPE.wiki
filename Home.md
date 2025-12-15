@@ -12,7 +12,7 @@ This project represents a networked implementation of the classic horizontal sho
 Navigate through the project documentation using the links below:
 
 ### Getting Started
-* **[[Installation and Build]]**: How to compile the project on Linux using CMake and Vcpkg. Includes quick-start scripts and dependencies.
+* **[[Installation and Build Guide]]**: How to compile the project on Linux using CMake and Vcpkg. Includes quick-start scripts and dependencies.
 
 ### Design
 * **[[Network Protocol]]**: Full specification of the UDP binary protocol used for communication (RFC-style documentation).
