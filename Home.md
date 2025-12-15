@@ -1,5 +1,3 @@
-# Welcome to the repo-r-type wiki !
-
 # R-Type: Advanced C++ Game Engine
 
 Welcome to the official documentation of our **R-Type** project.
