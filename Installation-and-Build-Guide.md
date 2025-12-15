@@ -81,7 +81,7 @@ Launch the client to connect to the server.
 To remove all build artifacts and start fresh:
 
 ```bash
-rm -rf build/
+rm -rf build/ or ./clean.sh
 ```
 
 ## Authors
