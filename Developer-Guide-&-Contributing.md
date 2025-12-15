@@ -1,5 +1,3 @@
-# Developer Guide & Contributing
-
 This document outlines the development workflow, coding standards, and tools used in the R-Type project. All contributors must follow these guidelines to ensure code quality and consistency.
 
 ## 1. Development Workflow
