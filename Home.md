@@ -13,10 +13,10 @@ Navigate through the project documentation using the links below:
 * **[[Installation and Build Guide]]**: How to compile the project on Linux using CMake and Vcpkg. Includes quick-start scripts and dependencies.
 
 ### Design
-* **[[Network Protocol]]**: Full specification of the UDP binary protocol used for communication (RFC-style documentation).
+* **[[Network Protocol Guide]]**: Full specification of the UDP binary protocol used for communication (RFC-style documentation).
 
 ### For Developers
-* **[[Developer Guide]]**: Contribution workflow, coding standards, git conventions, and CI/CD details.
+* **[[Developer & Contribution Guide]]**: Contribution workflow, coding standards, git conventions, and CI/CD details.
 
 ---
 
