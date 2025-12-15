@@ -49,12 +49,25 @@ To ensure consistent style, we use **clang-format**.
 
 ## 3. CI/CD Pipeline
 
-Our GitHub Actions pipeline automatically checks every Push and Pull Request.
+Our GitHub Actions pipeline (`r-type ci`) automatically enforces quality standards on every Push and Pull Request targeting `main` or `dev`.
 
-### Automated Checks
-1.  **Build Validation**: Compiles the Server and Client on Linux (Ubuntu).
-2.  **Dependency Check**: Ensures `vcpkg.json` is valid and dependencies load correctly.
-3.  **Unit Tests**: Runs `Catch2` test suite.
+### Automated Jobs
+
+The pipeline executes the following jobs in order:
+
+1.  **Commit Message Check** (`commitlint`):
+    * Validates that commit messages follow the **Conventional Commits** specification.
+    * **Requirement**: Messages must follow the format `type: description` (e.g., `feat: add player movement`, `fix: resolve crash`).
+    * This ensures a clean and readable git history.
+
+2.  **Code Formatting** (`clang_format`):
+    * Checks all C++ source files (`.cpp`, `.hpp`, etc.) against the project's style rules.
+    * **Action**: If this job fails, run `clang-format -i` locally on your modified files before pushing.
+
+3.  **Build Validation** (`build`):
+    * Runs only if the previous checks pass.
+    * Bootstraps **Vcpkg** and installs required system dependencies (SFML, OpenAL, etc.).
+    * Configures and compiles the project in **Release** mode on **Ubuntu** to ensure the codebase is stable and error-free.
 
 > **Warning:** Do not modify the `.github/workflows` files unless you are the repository maintainer.
 
