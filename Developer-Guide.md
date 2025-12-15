@@ -59,3 +59,22 @@ Our GitHub Actions pipeline automatically checks every Push and Pull Request.
 3.  **Unit Tests**: Runs `Catch2` test suite.
 
 > **Warning:** Do not modify the `.github/workflows` files unless you are the repository maintainer.
+
+---
+
+## Authors
+
+**Epitech Paris**
+
+- **Raphaël Chanliongco**
+- **Hubert Touraine**
+- **Jean-Baptiste Boshra**
+- **Gabin Rudigoz**
+- **Ylan Cuvier**
+- **Swann Grandin**
+
+---
+<br>
+<p align="center">
+  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/Epitech.png/320px-Epitech.png" alt="Epitech Logo" width="200">
+</p>
