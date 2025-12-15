@@ -89,7 +89,7 @@ High-frequency update to sync movements.
 | `0x04` | `float` | **X** | New X Coordinate. |
 | `0x08` | `float` | **Y** | New Y Coordinate. |
 
-<br>
+---
 
 ## Authors
 
@@ -102,6 +102,7 @@ High-frequency update to sync movements.
 - **Ylan Cuvier**
 - **Swann Grandin**
 
+---
 <br>
 <p align="center">
   <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/Epitech.png/320px-Epitech.png" alt="Epitech Logo" width="200">
