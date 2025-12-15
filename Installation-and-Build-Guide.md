@@ -1,5 +1,3 @@
-# Installation & Build Guide
-
 This project is built using **CMake** and **Vcpkg** to ensure a fully self-contained development environment. It does not require manual installation of third-party libraries (like SFML or Asio) on your system, as the build system handles them automatically.
 
 ## Prerequisites
@@ -98,6 +96,7 @@ rm -rf build/
 - **Swann Grandin**
 
 ---
+
 <br>
 <p align="center">
   <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/Epitech.png/320px-Epitech.png" alt="Epitech Logo" width="200">
