@@ -69,8 +69,6 @@ The pipeline executes the following jobs in order:
     * Bootstraps **Vcpkg** and installs required system dependencies (SFML, OpenAL, etc.).
     * Configures and compiles the project in **Release** mode on **Ubuntu** to ensure the codebase is stable and error-free.
 
-> **Warning:** Do not modify the `.github/workflows` files unless you are the repository maintainer.
-
 ---
 
 ## Authors
