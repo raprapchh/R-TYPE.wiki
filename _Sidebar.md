@@ -1,5 +1,5 @@
 # Navigation
 * [[Home]]
-* [[Installation and Build]]
+* [[Installation and Build Guide]]
 * [[Network Protocol]]
 * [[Developer Guide]]
