@@ -85,3 +85,20 @@ To remove all build artifacts and start fresh:
 ```bash
 rm -rf build/
 ```
+
+## Authors
+
+**Epitech Paris**
+
+- **Raphaël Chanliongco**
+- **Hubert Touraine**
+- **Jean-Baptiste Boshra**
+- **Gabin Rudigoz**
+- **Ylan Cuvier**
+- **Swann Grandin**
+
+---
+<br>
+<p align="center">
+  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/Epitech.png/320px-Epitech.png" alt="Epitech Logo" width="200">
+</p>
