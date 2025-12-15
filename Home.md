@@ -32,13 +32,13 @@ The goal of this project is to create a fully functional, multithreaded game eng
 * **Network**: Asynchronous UDP communication via `Asio`.
 * **Graphics**: 2D Rendering Client using `SFML`.
 * **Build System**: CMake with `Vcpkg` dependency management.
-* **Platform**: Native Linux support (Windows compatible).
+* **Platform**: Native Linux support.
 
 ### Current Status
 * **Core Engine**: Functional ECS.
 * **Networking**: Binary UDP protocol implemented.
 * **Gameplay**: Basic movement and shooting.
-* **Advanced Features**: Interpolation and prediction (In Progress).
+* **Advanced Features**: Interpolation and prediction.
 
 ---
 
