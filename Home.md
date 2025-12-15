@@ -14,7 +14,7 @@ Navigate through the project documentation using the links below:
 ### Getting Started
 * **[[Installation and Build]]**: How to compile the project on Linux using CMake and Vcpkg. Includes quick-start scripts and dependencies.
 
-### Architecture & Design
+### Design
 * **[[Network Protocol]]**: Full specification of the UDP binary protocol used for communication (RFC-style documentation).
 
 ### For Developers
