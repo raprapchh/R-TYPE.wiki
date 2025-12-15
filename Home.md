@@ -15,7 +15,6 @@ Navigate through the project documentation using the links below:
 * **[[Installation and Build]]**: How to compile the project on Linux using CMake and Vcpkg. Includes quick-start scripts and dependencies.
 
 ### Architecture & Design
-* **[[Software Architecture]]**: Deep dive into our custom Game Engine, the ECS (Entity-Component-System) implementation, and the Server/Client decoupling.
 * **[[Network Protocol]]**: Full specification of the UDP binary protocol used for communication (RFC-style documentation).
 
 ### For Developers
