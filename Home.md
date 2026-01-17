@@ -16,7 +16,6 @@ This project is a networked game engine built from scratch using a custom **Enti
 **Technical Documentation**
 * **[[Developer & Contribution Guide]]**: Workflow, coding standards, and CI/CD pipelines.
 * **[[Network Protocol Guide]]**: RFC-style specification of the binary UDP protocol.
-* **[[Engine Architecture]]**: Deep dive into the ECS implementation and System logic.
 
 ---
 
