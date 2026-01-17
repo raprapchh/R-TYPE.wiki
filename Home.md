@@ -1,45 +1,44 @@
 # R-Type: Advanced C++ Game Engine
 
 Welcome to the official documentation of our **R-Type** project.
-This project represents a networked implementation of the classic horizontal shooter game, built upon a custom **Entity-Component-System (ECS)** engine written in modern **C++20**.
+This project is a networked game engine built from scratch using a custom **Entity-Component-System (ECS)** architecture and modern **C++20** standards.
+
+[![Windows MSVC Build](https://github.com/raprapchh/repo-r-type/actions/workflows/windows-msvc.yml/badge.svg)](https://github.com/raprapchh/repo-r-type/actions/workflows/windows-msvc.yml)
+[![Linux Build](https://github.com/raprapchh/repo-r-type/actions/workflows/linux_build.yml/badge.svg)](https://github.com/raprapchh/repo-r-type/actions/workflows/linux_build.yml)
 
 ---
 
-## Documentation Index
+## 📚 Documentation Index
 
-Navigate through the project documentation using the links below:
+**Getting Started**
+* **[[Installation and Build Guide]]**: Compilation instructions for Linux (GCC/Clang) and Windows (MSVC).
 
-### Getting Started
-* **[[Installation and Build Guide]]**: How to compile the project on Linux using CMake and Vcpkg. Includes quick-start scripts and dependencies.
-
-### Design
-* **[[Network Protocol Guide]]**: Full specification of the UDP binary protocol used for communication (RFC-style documentation).
-
-### For Developers
-* **[[Developer & Contribution Guide]]**: Contribution workflow, coding standards, git conventions, and CI/CD details.
+**Technical Documentation**
+* **[[Developer & Contribution Guide]]**: Workflow, coding standards, and CI/CD pipelines.
+* **[[Network Protocol Guide]]**: RFC-style specification of the binary UDP protocol.
+* **[[Engine Architecture]]**: Deep dive into the ECS implementation and System logic.
 
 ---
 
-## Project Overview
+## ⚙️ Technical Overview
 
-The goal of this project is to create a fully functional, multithreaded game engine capable of handling real-time network interactions.
+The primary goal of this project is to implement a multithreaded, real-time game engine capable of handling network replication and latency management.
 
-### Key Technical Features
-* **Engine**: Custom ECS (Entity Component System) using `EnTT`.
+### Technology Stack
+* **Core Language**: C++20 (Concepts, Modules support).
+* **Architecture**: Custom **ECS** (Entity Component System) for cache-friendly performance and modularity.
 * **Network**: Asynchronous UDP communication via `Asio`.
-* **Graphics**: 2D Rendering Client using `SFML`.
-* **Build System**: CMake with `Vcpkg` dependency management.
-* **Platform**: Native Linux support.
+* **Graphics**: 2D Client rendering using `SFML`.
+* **Build System**: CMake + Vcpkg.
 
-### Current Status
-* **Core Engine**: Functional ECS.
-* **Networking**: Binary UDP protocol implemented.
-* **Gameplay**: Basic movement and shooting.
-* **Advanced Features**: Interpolation and prediction.
+### Engine Capabilities
+* **Cross-Platform**: Native support for **Linux** and **Windows**.
+* **Network Model**: Server-Authoritative with Client-Side Prediction.
+* **Modularity**: Systems are decoupled from the core loop, allowing easy extension.
 
 ---
 
-## Authors
+## 👥 Authors
 
 **Epitech Paris**
 
@@ -53,5 +52,5 @@ The goal of this project is to create a fully functional, multithreaded game eng
 ---
 <br>
 <p align="center">
-  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/Epitech.png/320px-Epitech.png" alt="Epitech Logo" width="200">
+  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/Epitech.png/320px-Epitech.png" alt="Epitech Logo" width="200">
 </p>
