@@ -3,9 +3,6 @@
 Welcome to the official documentation of our **R-Type** project.
 This project is a networked game engine built from scratch using a custom **Entity-Component-System (ECS)** architecture and modern **C++20** standards.
 
-[![Windows MSVC Build](https://github.com/raprapchh/repo-r-type/actions/workflows/windows-msvc.yml/badge.svg)](https://github.com/raprapchh/repo-r-type/actions/workflows/windows-msvc.yml)
-[![Linux Build](https://github.com/raprapchh/repo-r-type/actions/workflows/linux_build.yml/badge.svg)](https://github.com/raprapchh/repo-r-type/actions/workflows/linux_build.yml)
-
 ---
 
 ## 📚 Documentation Index
